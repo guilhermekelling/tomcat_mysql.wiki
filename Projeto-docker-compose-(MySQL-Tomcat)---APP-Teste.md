@@ -3,7 +3,7 @@ Projeto com docker-compose.yml(MySQL+Tomcat) e APP de teste em JSF, que faz o To
 # Para rodar o projeto, você precisa:
 * Instalar o Docker
 * Baixar os arquivos desse repositório e acessar a pasta onde ele foi armazenado via terminal
-* Rodar o seguinte comando no terminal: docker-compose up -d 
+* Rodar o seguinte comando no terminal: `docker-compose up -d` 
 
 # Endereço para acessar o APP:
 http://localhost:8080/Teste-db
