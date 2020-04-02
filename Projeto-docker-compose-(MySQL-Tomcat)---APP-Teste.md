@@ -1,0 +1,14 @@
+Projeto com docker-compose.yml(MySQL+Tomcat) e APP de teste em JSF, que faz o Tomcat interagir com o banco de dados MySQL.
+
+Endereço para acessar o APP:
+http://localhost:8080/Teste-db
+
+Dados Acesso Tomcat:
+http://localhost:8080/
+USER: admin
+PASSWORD: 123
+
+Dados para acesso MySQL:
+DATABASE: example_db
+USER: root
+PASSWORD: admin
